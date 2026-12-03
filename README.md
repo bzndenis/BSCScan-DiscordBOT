@@ -1,21 +1,23 @@
 # BSCScan-DiscordBOT
-<h2>Author</h2>
-<ul>
-<li>Nicolas Fernandez Sanz</li>
-</ul>
-<h2>Installation</h2>
-<ul>
-<li>Create your BOTs in the <a href="https://discord.com/developers/applications">Discord Developer Portal</a>.</li>
-<li><strong>Invite</strong> the BOTs to your server, <strong>you do not need to asingn any special permission</strong>.It is recommended to create a new role for them.</li>
-<li>Include your Bots Tokens, contracts and names in the .env file, <strong> be carefull to use the template!</strong></li> <strong> Remember this script can run more than one bot!</strong>
-</ul>
-The script will create all the Bots you introduced, remember that only BSC tokens are supported!
-<h3>Install the dependencies with </h3>
-<ul>
-<li>pip install discord</li>
-<li>pip install configparser</li>
-<li>pip install cloudscraper</li>
-<li>pip install cloudscraper</li>
-<li>pip install beautifulsoup4</li>
-<li>The Scripts was developed with Python 3.10</li>
-</ul>
+
+Bot Discord berbasis Python untuk mengambil informasi token BSC dari BSCScan dan menampilkannya secara real-time di Discord.
+
+## Author
+
+- Nicolas Fernandez Sanz
+
+## Instalasi
+
+1. Buat bot di [Discord Developer Portal](https://discord.com/developers/applications) dan undang ke server Discord Anda (tidak memerlukan izin khusus; disarankan membuat role tersendiri).
+2. Isi token bot, kontrak token BSC, dan nama token pada file `config.env` sesuai format template (mendukung lebih dari satu bot sekaligus; jangan commit token asli).
+3. Pasang dependensi Python (dikembangkan dengan Python 3.10):
+
+```bash
+pip install -r requirements.txt
+```
+
+## Menjalankan Bot
+
+```bash
+python main.py
+```
